@@ -1,6 +1,6 @@
 const mongoose = require ('mongoose');
-// const mongoURI = 'mongodb://localhost:27017'; localhost resolves to ipv6
-const mongoURI = 'mongodb://0.0.0.0:27017';      //0.0.0.0 resolves to ipv4
+// const mongoURI = 'mongodb://localhost:27017/inotebook'; localhost resolves to ipv6
+const mongoURI = 'mongodb://0.0.0.0:27017/inotebook';      //0.0.0.0 resolves to ipv4
 
 const connectToMongo = () => {
     // mongoose.connect(mongoURI,() =>{
